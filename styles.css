@@ -1,0 +1,66 @@
+body {
+    background-color:lightyellow; 
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h2 {
+    color: green;
+    background-color: lavender;
+    padding: 5px;
+}
+
+p {
+    color: blue;
+    background-color: lightblue;
+    line-height: 1.6;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.highlight {
+    background-color: yellow;
+    color: orange;
+    font-weight: bold;
+    padding: 3px 6px;
+    border-radius: 3px; 
+}
+
+#section-title {
+    color: darkgreen;
+    background-color: lightgreen;
+    padding: 10px;
+    border: 2px solid green;
+    border-radius: 10px;
+}
+
+#main-quote {
+    color: darkred;
+    font-style: italic;
+    font-size: 1.15em;
+    background-color: palegoldenrod;
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 1px solid blue;
+}
+
+del {
+    color: red;
+    background-color: pink;
+    padding: 0 3px;
+    border-radius: 2px;
+}
+
+mark {
+    color: orange;
+    background-color: yellow;
+    padding: 0 3px;
+    border-radius: 2px; 
+}
+
+blockquote {
+    background-color: lightgray;
+    color: purple;
+    font-style: italic;
+    border-radius: 3px;
+}
